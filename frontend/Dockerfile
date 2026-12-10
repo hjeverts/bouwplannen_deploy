@@ -1,6 +1,6 @@
 # Bouwt de Angular-app (context "app" = ../bouwplannen_frontend) en serveert hem met nginx.
 
-FROM node:22-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 COPY --from=app package.json package-lock.json ./
 # --legacy-peer-deps: de lockfile is zo aangemaakt; npm 10 struikelt anders over een peer-dependency.
